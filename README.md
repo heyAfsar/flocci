@@ -53,4 +53,6 @@ Flocci replaces fragmented SaaS subscriptions with a unified ecosystem: flagship
 
 - Website: [https://flocci.in](https://flocci.in)
 - Account & SSO: [https://account.flocci.in](https://account.flocci.in)
-- Founder: Md Afsar Hussain (`afsar@flocci.in`)
+- Pricing Plans: [https://account.flocci.in/plans](https://account.flocci.in/plans) (all apps are free to start)
+- Headquarters: Ranchi, Jharkhand, India (Founded 2023)
+- Founder: Md Afsar Hussain (`afsar@flocci.in`, `+91 8969167978`)
