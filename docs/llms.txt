@@ -1,0 +1,37 @@
+# Flocci Technologies
+
+> Products people choose. Systems industries depend on.
+
+Flocci (https://flocci.in) is a unified software ecosystem replacing fragmented SaaS subscriptions with one account, one shared credit wallet, Flocci Graph, and Flocci Intelligence.
+
+## Links
+- Live Platform: https://flocci.in
+- Account & Plans (Free to Start): https://account.flocci.in/plans
+- Documentation: https://heyafsar.github.io/flocci/
+- GitHub: https://github.com/heyAfsar/flocci
+
+## Shared Platform Foundation
+- Flocci Account (https://account.flocci.in): Single Sign-On with Google or email, personal vs. organization persona isolation, and two-tier logout.
+- Shared Credit Wallet: 1,000-credit Founders Gift per app plus 500 free monthly credits, with pay-as-you-go top-ups and plans via PayU.
+- Flocci Graph: Privacy-safe structured activity events, cross-app context cues, and Graph Search.
+- Flocci Intelligence: Built-in AI authoring, semantic retrieval, resume screening, outreach scripting, and meeting synthesis with zero external API keys required.
+
+## Flagship Products
+- Flocci Pulse (https://pulse.flocci.in): Live polls, quizzes, word clouds, surveys, forms, petitions, live presentations, XM (eNPS), and branching persona assessments.
+- Flocci Chat (https://chat.flocci.in): Embeddable AI support widget with passive SPA DOM capture, HMAC identity, custom API actions, and real-time human takeover.
+- Flocci Talent Suite: Gmail-connected ATS with AI resume screening.
+- Flocci Leads: India-first B2B prospecting and call queues.
+- Flocci Recall: Universal capture and semantic memory.
+- Flocci Bento: Visual grid and portfolio builder.
+- Flocci Donna: AI meeting attendee for Google Meet.
+
+## Connected Work Apps
+- Flocci Workspaces: Unified team workspaces and databases.
+- Flocci Library: Notion and Confluence alternative for team documentation.
+- Flocci Projects: Jira alternative for issue tracking and sprints.
+- Flocci Infinity: Mural alternative for visual collaboration.
+- Flocci Calendar: Connected team scheduling.
+- Flocci Notes: Fast personal and team notes.
+
+## Industry ERP & POS Systems
+- Flocci ERP Core, Hotels Suite, Schools Suite, Garage ERP, Library ERP, Mart POS, Meds POS, and Restaurant POS.

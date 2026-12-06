@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flocci - Unified AI Products, Work Apps, and Industry ERPs</title>
+  <meta name="description" content="One account, one credit wallet, and a connected suite of flagship AI products, daily Work Apps, and industry ERP and POS systems by Flocci Technologies.">
+  <link rel="canonical" href="https://heyafsar.github.io/flocci/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Flocci - Products People Choose. Systems Industries Depend On.">
+  <meta property="og:description" content="Replace fragmented SaaS subscriptions with one account, one shared credit wallet, Flocci Graph, and Flocci Intelligence across 20+ connected products.">
+  <meta property="og:url" content="https://heyafsar.github.io/flocci/">
+  <meta property="og:image" content="https://heyafsar.github.io/flocci/cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flocci - Unified AI Products, Work Apps, and Industry ERPs">
+  <meta name="twitter:description" content="One account, one credit wallet, and 20+ connected AI products, Work Apps, and ERP/POS systems.">
+  <meta name="twitter:image" content="https://heyafsar.github.io/flocci/cover.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Flocci Technologies",
+        "url": "https://flocci.in",
+        "logo": "https://heyafsar.github.io/flocci/cover.png",
+        "foundingDate": "2023",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ranchi",
+          "addressRegion": "Jharkhand",
+          "addressCountry": "IN"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "afsar@flocci.in",
+          "contactType": "customer support"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Flocci",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://flocci.in",
+        "description": "Unified software ecosystem combining flagship AI products (Pulse, Chat, Talent Suite, Leads, Recall, Bento, Donna), connected Work Apps (Projects, Library, Infinity, Calendar, Notes), and industry ERP/POS systems.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR",
+          "description": "Free to start with 1,000 Founders Gift credits per app plus 500 free monthly credits."
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the Flocci shared credit wallet work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every new Flocci Account receives a one-time 1,000-credit Founders Gift per app plus 500 free monthly credits. Credits can be used across Flocci products without paying separate per-seat subscriptions for tools you rarely open."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between Flocci Graph and Flocci Intelligence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flocci Intelligence executes AI capabilities such as authoring, semantic search, resume screening, and meeting synthesis. Flocci Graph is the privacy-safe activity substrate that connects context across your Flocci apps without exposing raw private content."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I separate personal work from my company workspace?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Flocci Account enforces strict persona isolation between your personal workspace and your organization workspaces, keeping data, members, and credits cleanly separated."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-alt: #f3f0e8;
+      --ink: #141821;
+      --muted: #4b5563;
+      --border: #e5e0d5;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-ink: #ffffff;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(250, 249, 246, 0.92);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+    .brand { font-weight: 800; font-size: 1.15rem; color: var(--ink); letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.94rem; font-weight: 500; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--ink); }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+    .btn-primary:hover { text-decoration: none; opacity: 0.94; }
+    .hero { padding: 48px 0 32px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      line-height: 1.14;
+      letter-spacing: -0.03em;
+      margin: 0 0 16px;
+    }
+    .lead { font-size: 1.12rem; color: var(--muted); max-width: 720px; margin: 0 0 24px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+    .media-frame {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--surface);
+      box-shadow: 0 10px 30px rgba(20, 24, 33, 0.05);
+    }
+    .media-frame img { display: block; width: 100%; height: auto; }
+    section { padding: 40px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.7rem; letter-spacing: -0.02em; margin: 0 0 14px; }
+    h3 { font-size: 1.18rem; margin: 0 0 8px; }
+    p { margin: 0 0 14px; }
+    .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .card-alt { background: var(--surface-alt); }
+    ul { margin: 0 0 14px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+    table { width: 100%; border-collapse: collapse; min-width: 600px; font-size: 0.95rem; }
+    th, td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--surface-alt); font-weight: 700; }
+    tr:last-child td { border-bottom: none; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 48px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .footer-row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="https://flocci.in">Flocci</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#storyboard">Storyboard</a>
+        <a href="#guide">Functional Guide</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#comparison">Comparison</a>
+        <a href="llms.txt">llms.txt</a>
+      </nav>
+      <a class="btn btn-primary" href="https://account.flocci.in/plans">Free to Start</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" style="border-top: none;">
+      <span class="eyebrow">Flocci Ecosystem</span>
+      <h1>Products people choose. Systems industries depend on.</h1>
+      <p class="lead">One Flocci Account, one shared credit wallet, and a connected suite of flagship AI products, daily Work Apps, and complete industry ERP and POS systems.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://flocci.in">Open Flocci</a>
+        <a class="btn" href="https://account.flocci.in/plans">Explore Plans &amp; Free Credits</a>
+        <a class="btn" href="https://github.com/heyAfsar/flocci">GitHub Repository</a>
+      </div>
+      <div class="media-frame">
+        <img src="cover.png" alt="Flocci ecosystem overview">
+      </div>
+    </section>
+
+    <section id="storyboard">
+      <h2>A Day Inside Flocci</h2>
+      <div class="grid">
+        <div class="card card-alt">
+          <h3>Before Flocci: Ten Subscriptions, Zero Memory</h3>
+          <p>At 9:00 AM, your team logs into six disconnected tabs. Your product manager checks Jira while ops hunts through Confluence. At 10:30 AM, HR exports resumes from a standalone ATS by hand and runs a Google Meet call with scattered notes. At 2:00 PM, a customer hits a generic FAQ bot that cannot check their order. At 4:00 PM, you run a town-hall poll in Mentimeter and pay per-seat licenses for four tools you barely open twice a month.</p>
+        </div>
+        <div class="card">
+          <h3>After Flocci: One Door, Shared Context</h3>
+          <p>Sign in once through <strong>Flocci Account</strong>. Your <strong>Projects</strong> board links directly to specs in <strong>Library</strong> and diagrams in <strong>Infinity</strong>. <strong>Talent Suite</strong> screens applicants from Gmail, <strong>Donna</strong> captures your Google Meet action items into Projects, <strong>Chat</strong> answers customers with live order actions, and <strong>Pulse</strong> runs your town-hall Q&amp;A. Every tool shares one credit wallet and <strong>Flocci Graph</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="guide">
+      <h2>Customer-Facing Functional Guide</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>1. One Flocci Account</h3>
+          <ul>
+            <li>Single Sign-On across every Flocci product with Google or email.</li>
+            <li>Clean separation between personal and organization workspaces.</li>
+            <li>Two-tier logout: sign out of one app or sign out everywhere.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>2. Shared Credit Wallet</h3>
+          <ul>
+            <li>1,000-credit Founders Gift per app plus 500 free monthly credits.</li>
+            <li>No forced per-seat lock-in for occasional tools.</li>
+            <li>Pay-as-you-go top-ups and recurring plans via PayU.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>3. Flocci Graph &amp; Search</h3>
+          <ul>
+            <li>Privacy-safe activity events shared across connected apps.</li>
+            <li>Cross-app context cues flow between Leads, Library, Donna, Projects, and Pulse.</li>
+            <li>Graph Search surfaces people, tasks, docs, and activity across workspaces.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>4. Flocci Intelligence</h3>
+          <ul>
+            <li>Built-in AI authoring, semantic retrieval, screening, and synthesis.</li>
+            <li>Zero external API keys required from users or teams.</li>
+            <li>Transparent credit metering inside your shared wallet.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="ecosystem">
+      <h2>Three Product Families</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Flagship Products (7)</h3>
+          <ul>
+            <li><strong>Flocci Pulse:</strong> Live polls, quizzes, word clouds, surveys, forms, petitions, XM (eNPS), and persona assessments.</li>
+            <li><strong>Flocci Chat:</strong> Source-grounded AI support widget with passive SPA capture, custom actions, and live human takeover.</li>
+            <li><strong>Flocci Talent Suite:</strong> Gmail-connected ATS with AI resume screening.</li>
+            <li><strong>Flocci Leads:</strong> India-first B2B prospecting and call queues.</li>
+            <li><strong>Flocci Recall:</strong> Universal capture and semantic memory.</li>
+            <li><strong>Flocci Bento:</strong> Visual grid and portfolio builder.</li>
+            <li><strong>Flocci Donna:</strong> AI meeting attendee for Google Meet.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Connected Work Apps (6)</h3>
+          <ul>
+            <li><strong>Flocci Workspaces:</strong> Unified team workspaces and databases.</li>
+            <li><strong>Flocci Library:</strong> The Notion and Confluence alternative for team docs.</li>
+            <li><strong>Flocci Projects:</strong> The Jira alternative for issues, sprints, and execution.</li>
+            <li><strong>Flocci Infinity:</strong> The Mural alternative for visual collaboration.</li>
+            <li><strong>Flocci Calendar:</strong> Connected team scheduling.</li>
+            <li><strong>Flocci Notes:</strong> Fast personal and team notes.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Industry ERP &amp; POS Systems</h3>
+          <ul>
+            <li><strong>Flocci ERP Core:</strong> Attendance, leave requests, and payroll runs.</li>
+            <li><strong>Flocci Hotels Suite:</strong> Property management and room boards.</li>
+            <li><strong>Flocci Schools Suite:</strong> Timetable intelligence and fee collection.</li>
+            <li><strong>Flocci Garage ERP:</strong> Automotive workshop job cards and service.</li>
+            <li><strong>Flocci Library ERP:</strong> Institutional catalog and circulation.</li>
+            <li><strong>Flocci POS Suite:</strong> Mart POS, Meds POS, and Restaurant POS.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparison">
+      <h2>Flocci vs. Fragmented SaaS</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th>Flocci Ecosystem</th>
+              <th>Fragmented SaaS Stack</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Identity &amp; Access</td>
+              <td>One Flocci Account with personal vs. organization isolation</td>
+              <td>Separate logins, 2FA, and provisioning per vendor</td>
+            </tr>
+            <tr>
+              <td>Pricing Model</td>
+              <td>Shared Credit Wallet (1,000 Founders Gift/app + 500/mo free)</td>
+              <td>Stacked per-seat monthly bills across 6 to 10 vendors</td>
+            </tr>
+            <tr>
+              <td>Cross-App Context</td>
+              <td>Native Flocci Graph cues and Graph Search</td>
+              <td>Brittle webhooks, third-party glue, or manual copy-paste</td>
+            </tr>
+            <tr>
+              <td>AI Capabilities</td>
+              <td>Built-in Flocci Intelligence, zero API keys to manage</td>
+              <td>Separate per-seat AI add-ons charged by every vendor</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ecosystem Showcase</h2>
+      <div class="media-frame">
+        <img src="hero.png" alt="Flocci ecosystem showcase">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div>&copy; 2026 Flocci Technologies. Ranchi, Jharkhand, India.</div>
+      <div>
+        <a href="https://flocci.in">flocci.in</a> &middot;
+        <a href="https://account.flocci.in/plans">account.flocci.in/plans</a> &middot;
+        <a href="mailto:afsar@flocci.in">afsar@flocci.in</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
